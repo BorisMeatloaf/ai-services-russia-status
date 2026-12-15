@@ -1,7 +1,7 @@
 {
   "source": "Нейро.PRO",
   "catalogUrl": "https://neyro.pro/rating",
-  "total": 86,
+  "total": 90,
   "items": [
     {
       "name": "ChatGPT",
@@ -82,10 +82,10 @@
       "ruSupport": true,
       "isRuOrigin": true,
       "hasFreeTier": true,
-      "pricingModel": "free",
-      "priceShort": "от 100 ₽/мес",
+      "pricingModel": "freemium",
+      "priceShort": "Бесплатно / от 100 ₽",
       "reviewUrl": "https://neyro.pro/rating/alisa-ai",
-      "updatedAt": "2026-11-30T23:00:58.972Z"
+      "updatedAt": "2026-12-12T12:25:45.668Z"
     },
     {
       "name": "Antigravity",
@@ -127,7 +127,7 @@
       "pricingModel": "paid",
       "priceShort": "от $20/мес",
       "reviewUrl": "https://neyro.pro/rating/claude-code",
-      "updatedAt": "2026-12-10T09:18:09.989Z"
+      "updatedAt": "2026-12-12T12:24:47.378Z"
     },
     {
       "name": "Codex",
@@ -148,7 +148,7 @@
       "pricingModel": "freemium",
       "priceShort": "от $20 / мес",
       "reviewUrl": "https://neyro.pro/rating/codex",
-      "updatedAt": "2026-12-10T09:40:51.081Z"
+      "updatedAt": "2026-12-12T12:29:54.732Z"
     },
     {
       "name": "DeepSeek",
@@ -169,7 +169,7 @@
       "pricingModel": "free",
       "priceShort": "Бесплатно",
       "reviewUrl": "https://neyro.pro/rating/deepseek",
-      "updatedAt": "2026-12-01T18:43:38.623Z"
+      "updatedAt": "2026-12-12T12:26:38.805Z"
     },
     {
       "name": "Kling AI",
@@ -208,10 +208,10 @@
       "ruSupport": true,
       "isRuOrigin": false,
       "hasFreeTier": true,
-      "pricingModel": "free",
-      "priceShort": "Бесплатно",
+      "pricingModel": "freemium",
+      "priceShort": "Бесплатно / от $4/мес",
       "reviewUrl": "https://neyro.pro/rating/qwen",
-      "updatedAt": "2026-12-01T19:10:02.955Z"
+      "updatedAt": "2026-12-12T12:29:54.721Z"
     },
     {
       "name": "Cursor",
@@ -295,7 +295,7 @@
       "pricingModel": "freemium",
       "priceShort": "в Gemini от $4.99",
       "reviewUrl": "https://neyro.pro/rating/google-flow",
-      "updatedAt": "2026-11-30T22:58:18.606Z"
+      "updatedAt": "2026-12-12T12:20:46.204Z"
     },
     {
       "name": "Ideogram",
@@ -316,7 +316,7 @@
       "pricingModel": "freemium",
       "priceShort": "от $20/мес",
       "reviewUrl": "https://neyro.pro/rating/ideogram",
-      "updatedAt": "2026-12-01T08:57:19.859Z"
+      "updatedAt": "2026-12-12T12:26:38.807Z"
     },
     {
       "name": "Kaiber",
@@ -337,7 +337,7 @@
       "pricingModel": "paid",
       "priceShort": "от $10/мес",
       "reviewUrl": "https://neyro.pro/rating/kaiber",
-      "updatedAt": "2026-11-08T20:53:56.309Z"
+      "updatedAt": "2026-12-12T12:32:08.235Z"
     },
     {
       "name": "Krea",
@@ -358,7 +358,7 @@
       "pricingModel": "freemium",
       "priceShort": "от $9/мес",
       "reviewUrl": "https://neyro.pro/rating/krea",
-      "updatedAt": "2026-12-01T10:06:40.364Z"
+      "updatedAt": "2026-12-12T12:24:47.382Z"
     },
     {
       "name": "Magnific",
@@ -379,7 +379,7 @@
       "pricingModel": "paid",
       "priceShort": "от $20/мес",
       "reviewUrl": "https://neyro.pro/rating/magnific",
-      "updatedAt": "2026-12-01T20:53:08.420Z"
+      "updatedAt": "2026-12-12T12:26:38.816Z"
     },
     {
       "name": "Midjourney",
@@ -400,7 +400,7 @@
       "pricingModel": "paid",
       "priceShort": "от $10/мес",
       "reviewUrl": "https://neyro.pro/rating/midjourney",
-      "updatedAt": "2026-11-30T23:02:23.192Z"
+      "updatedAt": "2026-12-12T12:29:54.715Z"
     },
     {
       "name": "Perplexity",
@@ -421,7 +421,7 @@
       "pricingModel": "freemium",
       "priceShort": "от $17/мес",
       "reviewUrl": "https://neyro.pro/rating/perplexity",
-      "updatedAt": "2026-11-30T23:00:58.967Z"
+      "updatedAt": "2026-12-12T12:25:45.672Z"
     },
     {
       "name": "Suno",
@@ -442,7 +442,7 @@
       "pricingModel": "freemium",
       "priceShort": "от $10/мес",
       "reviewUrl": "https://neyro.pro/rating/suno",
-      "updatedAt": "2026-12-01T19:25:28.293Z"
+      "updatedAt": "2026-12-12T12:29:54.697Z"
     },
     {
       "name": "Bolt.new",
@@ -484,7 +484,7 @@
       "pricingModel": "freemium",
       "priceShort": "от $18/мес",
       "reviewUrl": "https://neyro.pro/rating/flora-ai",
-      "updatedAt": "2026-12-01T10:14:28.364Z"
+      "updatedAt": "2026-12-12T12:25:45.673Z"
     },
     {
       "name": "Fotor",
@@ -502,10 +502,10 @@
       "ruSupport": true,
       "isRuOrigin": false,
       "hasFreeTier": true,
-      "pricingModel": "free",
-      "priceShort": "Бесплатно",
+      "pricingModel": "freemium",
+      "priceShort": "от $3.33/мес",
       "reviewUrl": "https://neyro.pro/rating/fotor",
-      "updatedAt": "2026-12-01T22:19:17.622Z"
+      "updatedAt": "2026-12-12T12:24:47.388Z"
     },
     {
       "name": "GigaChat",
@@ -607,10 +607,10 @@
       "ruSupport": false,
       "isRuOrigin": false,
       "hasFreeTier": false,
-      "pricingModel": "paid",
-      "priceShort": "от $20/мес",
+      "pricingModel": "freemium",
+      "priceShort": "от $10/мес",
       "reviewUrl": "https://neyro.pro/rating/meshy",
-      "updatedAt": "2026-11-09T13:21:31.847Z"
+      "updatedAt": "2026-12-12T12:32:08.228Z"
     },
     {
       "name": "MiniMax Code",
@@ -628,8 +628,8 @@
       "ruSupport": false,
       "isRuOrigin": false,
       "hasFreeTier": true,
-      "pricingModel": "free",
-      "priceShort": "Бесплатно",
+      "pricingModel": "paid",
+      "priceShort": "от $22/мес",
       "reviewUrl": "https://neyro.pro/rating/minimax-code",
       "updatedAt": "2026-12-01T20:53:08.406Z"
     },
@@ -673,7 +673,7 @@
       "pricingModel": "paid",
       "priceShort": "от 1 154 ₽/мес",
       "reviewUrl": "https://neyro.pro/rating/pollo-ai",
-      "updatedAt": "2026-11-30T22:58:18.612Z"
+      "updatedAt": "2026-12-12T12:20:46.208Z"
     },
     {
       "name": "Submagic",
@@ -694,7 +694,7 @@
       "pricingModel": "trial",
       "priceShort": "от €19/мес",
       "reviewUrl": "https://neyro.pro/rating/submagic",
-      "updatedAt": "2026-12-01T10:25:15.762Z"
+      "updatedAt": "2026-12-12T12:29:54.740Z"
     },
     {
       "name": "Synthesia",
@@ -715,7 +715,7 @@
       "pricingModel": "freemium",
       "priceShort": "от $19/мес",
       "reviewUrl": "https://neyro.pro/rating/synthesia",
-      "updatedAt": "2026-12-01T09:37:55.472Z"
+      "updatedAt": "2026-12-12T12:29:54.713Z"
     },
     {
       "name": "Timeweb Cloud AI",
@@ -757,7 +757,7 @@
       "pricingModel": "paid",
       "priceShort": "от $19/мес",
       "reviewUrl": "https://neyro.pro/rating/topaz",
-      "updatedAt": "2026-12-01T09:25:28.883Z"
+      "updatedAt": "2026-12-12T12:29:54.676Z"
     },
     {
       "name": "v0",
@@ -778,7 +778,7 @@
       "pricingModel": "paid",
       "priceShort": "от $30/мес",
       "reviewUrl": "https://neyro.pro/rating/v0",
-      "updatedAt": "2026-12-01T20:06:44.168Z"
+      "updatedAt": "2026-12-12T12:26:38.812Z"
     },
     {
       "name": "Vidu Studio",
@@ -799,7 +799,7 @@
       "pricingModel": "freemium",
       "priceShort": "от $10/мес",
       "reviewUrl": "https://neyro.pro/rating/vidu-studio",
-      "updatedAt": "2026-12-01T20:53:08.427Z"
+      "updatedAt": "2026-12-12T12:29:54.699Z"
     },
     {
       "name": "Viggle",
@@ -820,7 +820,7 @@
       "pricingModel": "freemium",
       "priceShort": "от $9.99/мес",
       "reviewUrl": "https://neyro.pro/rating/viggle",
-      "updatedAt": "2026-12-01T10:52:13.559Z"
+      "updatedAt": "2026-12-12T12:26:38.814Z"
     },
     {
       "name": "Шедеврум",
@@ -838,10 +838,31 @@
       "ruSupport": true,
       "isRuOrigin": true,
       "hasFreeTier": true,
+      "pricingModel": "freemium",
+      "priceShort": "Бесплатно / от 100 ₽",
+      "reviewUrl": "https://neyro.pro/rating/shedevrum",
+      "updatedAt": "2026-12-12T12:20:46.212Z"
+    },
+    {
+      "name": "Яндекс Переводчик (AI)",
+      "slug": "yandeks-perevodchik-ai",
+      "category": "Продуктивность",
+      "categories": [
+        "Продуктивность"
+      ],
+      "subcategory": "Перевод текстов и документов",
+      "tagline": "Бесплатный ИИ-переводчик с LLM, чатом Алисы AI, переводом документов и ИИ-редактором",
+      "stars": 4.4,
+      "worksInRussia": true,
+      "needsVpn": false,
+      "acceptsRuCards": false,
+      "ruSupport": true,
+      "isRuOrigin": true,
+      "hasFreeTier": true,
       "pricingModel": "free",
       "priceShort": "Бесплатно",
-      "reviewUrl": "https://neyro.pro/rating/shedevrum",
-      "updatedAt": "2026-11-30T23:02:23.206Z"
+      "reviewUrl": "https://neyro.pro/rating/yandeks-perevodchik-ai",
+      "updatedAt": "2026-12-12T12:21:01.971Z"
     },
     {
       "name": "DeepL",
@@ -859,8 +880,8 @@
       "ruSupport": true,
       "isRuOrigin": false,
       "hasFreeTier": true,
-      "pricingModel": "free",
-      "priceShort": "Бесплатно",
+      "pricingModel": "freemium",
+      "priceShort": "от $8.74/мес",
       "reviewUrl": "https://neyro.pro/rating/deepl",
       "updatedAt": "2026-12-01T22:24:14.019Z"
     },
@@ -883,7 +904,7 @@
       "pricingModel": "paid",
       "priceShort": "от $24/мес",
       "reviewUrl": "https://neyro.pro/rating/descript",
-      "updatedAt": "2026-12-01T23:02:14.196Z"
+      "updatedAt": "2026-12-12T12:24:47.393Z"
     },
     {
       "name": "Genspark",
@@ -901,10 +922,10 @@
       "ruSupport": false,
       "isRuOrigin": false,
       "hasFreeTier": true,
-      "pricingModel": "free",
-      "priceShort": "Бесплатно",
+      "pricingModel": "freemium",
+      "priceShort": "от $19.99/мес",
       "reviewUrl": "https://neyro.pro/rating/genspark",
-      "updatedAt": "2026-12-01T20:38:54.649Z"
+      "updatedAt": "2026-12-12T12:25:45.670Z"
     },
     {
       "name": "Higgsfield",
@@ -925,7 +946,7 @@
       "pricingModel": "freemium",
       "priceShort": "от $19/мес",
       "reviewUrl": "https://neyro.pro/rating/higgsfield",
-      "updatedAt": "2026-12-01T06:04:59.813Z"
+      "updatedAt": "2026-12-12T12:25:45.664Z"
     },
     {
       "name": "InVideo",
@@ -967,7 +988,7 @@
       "pricingModel": "freemium",
       "priceShort": "от 490 ₽",
       "reviewUrl": "https://neyro.pro/rating/invoka",
-      "updatedAt": "2026-12-03T17:21:23.205Z"
+      "updatedAt": "2026-12-12T12:28:56.302Z"
     },
     {
       "name": "KIE.AI",
@@ -1030,7 +1051,7 @@
       "pricingModel": "paid",
       "priceShort": "от $25/мес",
       "reviewUrl": "https://neyro.pro/rating/lovable",
-      "updatedAt": "2026-11-30T22:58:18.624Z"
+      "updatedAt": "2026-12-12T12:29:54.680Z"
     },
     {
       "name": "Pika",
@@ -1111,10 +1132,10 @@
       "ruSupport": false,
       "isRuOrigin": false,
       "hasFreeTier": true,
-      "pricingModel": "free",
-      "priceShort": "Бесплатно",
+      "pricingModel": "freemium",
+      "priceShort": "от $13/мес",
       "reviewUrl": "https://neyro.pro/rating/tripo",
-      "updatedAt": "2026-12-01T21:34:04.894Z"
+      "updatedAt": "2026-12-12T12:26:38.801Z"
     },
     {
       "name": "Upscayl",
@@ -1133,7 +1154,7 @@
       "isRuOrigin": false,
       "hasFreeTier": true,
       "pricingModel": "free",
-      "priceShort": "Бесплатно",
+      "priceShort": "Бесплатно (ПК) / от $24.99",
       "reviewUrl": "https://neyro.pro/rating/upscayl",
       "updatedAt": "2026-12-01T21:43:28.339Z"
     },
@@ -1177,7 +1198,7 @@
       "pricingModel": "paid",
       "priceShort": "от $18/мес",
       "reviewUrl": "https://neyro.pro/rating/zai",
-      "updatedAt": "2026-12-01T23:02:23.812Z"
+      "updatedAt": "2026-12-12T12:29:54.723Z"
     },
     {
       "name": "Сократик",
@@ -1198,7 +1219,7 @@
       "pricingModel": "paid",
       "priceShort": "от 149 ₽",
       "reviewUrl": "https://neyro.pro/rating/sokratik",
-      "updatedAt": "2026-11-30T22:58:18.590Z"
+      "updatedAt": "2026-12-12T12:29:54.669Z"
     },
     {
       "name": "СПЕШУ АИ",
@@ -1219,7 +1240,7 @@
       "pricingModel": "freemium",
       "priceShort": "от 192 ₽",
       "reviewUrl": "https://neyro.pro/rating/speshu-ai",
-      "updatedAt": "2026-11-18T06:33:10.290Z"
+      "updatedAt": "2026-12-12T12:28:56.304Z"
     },
     {
       "name": "Abacus AI",
@@ -1240,7 +1261,7 @@
       "pricingModel": "paid",
       "priceShort": "от $10/мес",
       "reviewUrl": "https://neyro.pro/rating/abacus-ai",
-      "updatedAt": "2026-11-08T20:54:23.746Z"
+      "updatedAt": "2026-12-12T12:32:08.234Z"
     },
     {
       "name": "Chad AI",
@@ -1258,10 +1279,10 @@
       "ruSupport": true,
       "isRuOrigin": true,
       "hasFreeTier": false,
-      "pricingModel": "paid",
+      "pricingModel": "freemium",
       "priceShort": "от 290 ₽/мес",
       "reviewUrl": "https://neyro.pro/rating/chad-ai",
-      "updatedAt": "2026-11-16T18:59:00.874Z"
+      "updatedAt": "2026-12-12T12:32:08.233Z"
     },
     {
       "name": "Fireflies",
@@ -1282,7 +1303,7 @@
       "pricingModel": "freemium",
       "priceShort": "от $18/мес",
       "reviewUrl": "https://neyro.pro/rating/fireflies",
-      "updatedAt": "2026-12-01T08:41:39.248Z"
+      "updatedAt": "2026-12-12T12:26:38.819Z"
     },
     {
       "name": "Gamma",
@@ -1300,8 +1321,8 @@
       "ruSupport": true,
       "isRuOrigin": false,
       "hasFreeTier": true,
-      "pricingModel": "free",
-      "priceShort": "Бесплатно",
+      "pricingModel": "freemium",
+      "priceShort": "от $9/мес",
       "reviewUrl": "https://neyro.pro/rating/gamma",
       "updatedAt": "2026-12-01T22:00:12.067Z"
     },
@@ -1324,7 +1345,7 @@
       "pricingModel": "freemium",
       "priceShort": "от $29/мес",
       "reviewUrl": "https://neyro.pro/rating/heygen",
-      "updatedAt": "2026-12-01T08:42:41.873Z"
+      "updatedAt": "2026-12-12T12:26:38.810Z"
     },
     {
       "name": "MashaGPT",
@@ -1342,10 +1363,10 @@
       "ruSupport": true,
       "isRuOrigin": true,
       "hasFreeTier": false,
-      "pricingModel": "paid",
-      "priceShort": "от 990 ₽/мес",
+      "pricingModel": "freemium",
+      "priceShort": "от 99 ₽/мес",
       "reviewUrl": "https://neyro.pro/rating/mashagpt",
-      "updatedAt": "2026-11-16T19:00:59.079Z"
+      "updatedAt": "2026-12-12T12:32:08.230Z"
     },
     {
       "name": "Notion AI",
@@ -1366,7 +1387,7 @@
       "pricingModel": "freemium",
       "priceShort": "от $12/мес",
       "reviewUrl": "https://neyro.pro/rating/notion-ai",
-      "updatedAt": "2026-12-01T07:55:32.517Z"
+      "updatedAt": "2026-12-12T12:29:54.702Z"
     },
     {
       "name": "OpenRouter",
@@ -1408,7 +1429,7 @@
       "pricingModel": "paid",
       "priceShort": "от €15/мес",
       "reviewUrl": "https://neyro.pro/rating/opus-clip",
-      "updatedAt": "2026-11-30T23:04:38.948Z"
+      "updatedAt": "2026-12-12T12:28:56.310Z"
     },
     {
       "name": "Replit Agent",
@@ -1429,7 +1450,7 @@
       "pricingModel": "freemium",
       "priceShort": "от $20/мес",
       "reviewUrl": "https://neyro.pro/rating/replit-agent",
-      "updatedAt": "2026-12-01T06:48:56.790Z"
+      "updatedAt": "2026-12-12T12:29:54.718Z"
     },
     {
       "name": "Spline",
@@ -1450,7 +1471,7 @@
       "pricingModel": "freemium",
       "priceShort": "от $15/мес",
       "reviewUrl": "https://neyro.pro/rating/spline",
-      "updatedAt": "2026-12-01T20:53:08.429Z"
+      "updatedAt": "2026-12-12T12:28:56.313Z"
     },
     {
       "name": "VEED.IO",
@@ -1468,10 +1489,31 @@
       "ruSupport": true,
       "isRuOrigin": false,
       "hasFreeTier": true,
-      "pricingModel": "free",
-      "priceShort": "Бесплатно",
+      "pricingModel": "freemium",
+      "priceShort": "от $10/мес",
       "reviewUrl": "https://neyro.pro/rating/veedio",
-      "updatedAt": "2026-12-01T21:38:43.349Z"
+      "updatedAt": "2026-12-12T12:29:54.683Z"
+    },
+    {
+      "name": "ZvenoAI",
+      "slug": "zvenoai",
+      "category": "Кодинг",
+      "categories": [
+        "Кодинг"
+      ],
+      "subcategory": "Единый API для ИИ-моделей",
+      "tagline": "Российский единый API к 460+ LLM, фото и видео с оплатой в рублях и бесплатными моделями",
+      "stars": 4.3,
+      "worksInRussia": true,
+      "needsVpn": false,
+      "acceptsRuCards": true,
+      "ruSupport": true,
+      "isRuOrigin": true,
+      "hasFreeTier": true,
+      "pricingModel": "freemium",
+      "priceShort": "Бесплатно / от 690 ₽",
+      "reviewUrl": "https://neyro.pro/rating/zvenoai",
+      "updatedAt": "2026-12-13T06:50:16.022Z"
     },
     {
       "name": "Captions AI",
@@ -1492,7 +1534,7 @@
       "pricingModel": "paid",
       "priceShort": "от $9.99/мес",
       "reviewUrl": "https://neyro.pro/rating/captions-ai",
-      "updatedAt": "2026-12-01T22:57:21.381Z"
+      "updatedAt": "2026-12-12T12:28:56.298Z"
     },
     {
       "name": "Dreamina",
@@ -1534,7 +1576,7 @@
       "pricingModel": "freemium",
       "priceShort": "от $35/мес",
       "reviewUrl": "https://neyro.pro/rating/medeo",
-      "updatedAt": "2026-12-01T20:47:21.414Z"
+      "updatedAt": "2026-12-12T12:24:47.390Z"
     },
     {
       "name": "ruGPT",
@@ -1555,7 +1597,7 @@
       "pricingModel": "freemium",
       "priceShort": "от 180 ₽/мес",
       "reviewUrl": "https://neyro.pro/rating/rugpt",
-      "updatedAt": "2026-12-03T17:04:18.452Z"
+      "updatedAt": "2026-12-12T12:28:56.306Z"
     },
     {
       "name": "Trae",
@@ -1573,10 +1615,10 @@
       "ruSupport": false,
       "isRuOrigin": false,
       "hasFreeTier": true,
-      "pricingModel": "free",
-      "priceShort": "Бесплатно",
+      "pricingModel": "freemium",
+      "priceShort": "от $20/мес",
       "reviewUrl": "https://neyro.pro/rating/trae",
-      "updatedAt": "2026-12-01T20:23:18.282Z"
+      "updatedAt": "2026-12-12T12:28:56.311Z"
     },
     {
       "name": "Manus",
@@ -1594,10 +1636,10 @@
       "ruSupport": false,
       "isRuOrigin": false,
       "hasFreeTier": true,
-      "pricingModel": "free",
-      "priceShort": "Бесплатно",
+      "pricingModel": "freemium",
+      "priceShort": "от $16.60/мес",
       "reviewUrl": "https://neyro.pro/rating/manus",
-      "updatedAt": "2026-12-01T20:27:59.739Z"
+      "updatedAt": "2026-12-12T12:29:54.725Z"
     },
     {
       "name": "Otter",
@@ -1618,7 +1660,7 @@
       "pricingModel": "paid",
       "priceShort": "от $8.33/мес",
       "reviewUrl": "https://neyro.pro/rating/otter",
-      "updatedAt": "2026-11-30T23:04:38.951Z"
+      "updatedAt": "2026-12-12T12:28:56.315Z"
     },
     {
       "name": "RunwayML",
@@ -1639,7 +1681,7 @@
       "pricingModel": "freemium",
       "priceShort": "от $15/мес",
       "reviewUrl": "https://neyro.pro/rating/runwayml",
-      "updatedAt": "2026-12-01T09:51:51.313Z"
+      "updatedAt": "2026-12-12T12:29:54.737Z"
     },
     {
       "name": "Study24.ai",
@@ -1660,7 +1702,7 @@
       "pricingModel": "paid",
       "priceShort": "от 199 ₽/нед",
       "reviewUrl": "https://neyro.pro/rating/study24ai",
-      "updatedAt": "2026-11-30T23:04:38.957Z"
+      "updatedAt": "2026-12-12T12:28:56.300Z"
     },
     {
       "name": "CharacterAI",
@@ -1678,10 +1720,10 @@
       "ruSupport": true,
       "isRuOrigin": false,
       "hasFreeTier": true,
-      "pricingModel": "free",
-      "priceShort": "Бесплатно",
+      "pricingModel": "freemium",
+      "priceShort": "от $4.99/мес",
       "reviewUrl": "https://neyro.pro/rating/characterai",
-      "updatedAt": "2026-12-01T22:19:17.618Z"
+      "updatedAt": "2026-12-12T12:26:38.822Z"
     },
     {
       "name": "GPTunnel",
@@ -1702,7 +1744,7 @@
       "pricingModel": "paid",
       "priceShort": "от 50 ₽",
       "reviewUrl": "https://neyro.pro/rating/gptunnel",
-      "updatedAt": "2026-11-30T22:51:20.627Z"
+      "updatedAt": "2026-12-12T12:29:54.692Z"
     },
     {
       "name": "SYNTX",
@@ -1765,7 +1807,50 @@
       "pricingModel": "freemium",
       "priceShort": "от $12/мес",
       "reviewUrl": "https://neyro.pro/rating/recraft",
-      "updatedAt": "2026-12-01T06:57:35.309Z"
+      "updatedAt": "2026-12-12T12:26:38.818Z"
+    },
+    {
+      "name": "Adobe Firefly",
+      "slug": "adobe-firefly",
+      "category": "Изображения",
+      "categories": [
+        "Изображения",
+        "Видео"
+      ],
+      "subcategory": "Дизайн, вектор и фоторедакторы",
+      "tagline": "Генератор изображений, видео и вектора внутри Adobe Creative Cloud",
+      "stars": 3.5,
+      "worksInRussia": false,
+      "needsVpn": true,
+      "acceptsRuCards": false,
+      "ruSupport": false,
+      "isRuOrigin": false,
+      "hasFreeTier": false,
+      "pricingModel": "freemium",
+      "priceShort": "от $9.99/мес",
+      "reviewUrl": "https://neyro.pro/rating/adobe-firefly",
+      "updatedAt": "2026-12-13T08:05:58.324Z"
+    },
+    {
+      "name": "Mistral Vibe",
+      "slug": "mistral-vibe",
+      "category": "Кодинг",
+      "categories": [
+        "Кодинг"
+      ],
+      "subcategory": "Универсальные чат-боты",
+      "tagline": "Быстрый ИИ-ассистент от Mistral AI для чата, документов и веб-поиска",
+      "stars": 3.5,
+      "worksInRussia": false,
+      "needsVpn": true,
+      "acceptsRuCards": false,
+      "ruSupport": false,
+      "isRuOrigin": false,
+      "hasFreeTier": true,
+      "pricingModel": "freemium",
+      "priceShort": "от $14.99/мес",
+      "reviewUrl": "https://neyro.pro/rating/mistral-vibe",
+      "updatedAt": "2026-12-13T08:05:58.324Z"
     },
     {
       "name": "Canva Dream Lab",
@@ -1786,7 +1871,7 @@
       "pricingModel": "paid",
       "priceShort": "от €12/мес",
       "reviewUrl": "https://neyro.pro/rating/canva-dream-lab",
-      "updatedAt": "2026-12-01T23:02:04.683Z"
+      "updatedAt": "2026-12-12T12:29:54.706Z"
     },
     {
       "name": "BotHub",
@@ -1807,7 +1892,7 @@
       "pricingModel": "paid",
       "priceShort": "от 290 ₽",
       "reviewUrl": "https://neyro.pro/rating/bothub",
-      "updatedAt": "2026-11-30T23:04:38.954Z"
+      "updatedAt": "2026-12-12T12:29:54.729Z"
     }
   ]
 }
