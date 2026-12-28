@@ -1,7 +1,7 @@
 {
   "source": "Нейро.PRO",
   "catalogUrl": "https://neyro.pro/rating",
-  "total": 90,
+  "total": 92,
   "items": [
     {
       "name": "ChatGPT",
@@ -443,6 +443,27 @@
       "priceShort": "от $10/мес",
       "reviewUrl": "https://neyro.pro/rating/suno",
       "updatedAt": "2026-12-12T12:29:54.697Z"
+    },
+    {
+      "name": "TTAPI",
+      "slug": "ttapi",
+      "category": "Кодинг",
+      "categories": [
+        "Кодинг"
+      ],
+      "subcategory": "Единый API для ИИ-моделей",
+      "tagline": "Единый API на 100+ моделей фото, видео, музыки и LLM с русскими доками и оплатой в USDT",
+      "stars": 4.6,
+      "worksInRussia": true,
+      "needsVpn": false,
+      "acceptsRuCards": false,
+      "ruSupport": false,
+      "isRuOrigin": false,
+      "hasFreeTier": true,
+      "pricingModel": "trial",
+      "priceShort": "от $10",
+      "reviewUrl": "https://neyro.pro/rating/ttapi",
+      "updatedAt": "2026-12-22T12:57:30.461Z"
     },
     {
       "name": "Bolt.new",
@@ -1556,6 +1577,27 @@
       "priceShort": "от $15/мес",
       "reviewUrl": "https://neyro.pro/rating/dreamina",
       "updatedAt": "2026-12-01T19:42:54.714Z"
+    },
+    {
+      "name": "Lork",
+      "slug": "lork",
+      "category": "Кодинг",
+      "categories": [
+        "Кодинг"
+      ],
+      "subcategory": "Создание сайтов и приложений",
+      "tagline": "Российский ИИ-конструктор сайтов и веб-приложений с плагинами для РФ и оплатой в рублях",
+      "stars": 4.2,
+      "worksInRussia": true,
+      "needsVpn": false,
+      "acceptsRuCards": true,
+      "ruSupport": true,
+      "isRuOrigin": true,
+      "hasFreeTier": true,
+      "pricingModel": "freemium",
+      "priceShort": "Бесплатно / от 645 ₽",
+      "reviewUrl": "https://neyro.pro/rating/lork",
+      "updatedAt": "2026-12-22T14:54:58.812Z"
     },
     {
       "name": "Medeo",
